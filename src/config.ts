@@ -34,7 +34,7 @@ const config: UpdateConfig = {
   android: {
     minVersion: '1.0.2',
     latestVersion: '1.0.2',
-    updateUrl: site,
+    updateUrl: 'https://play.google.com/store/apps/details?id=com.aeroguage.android',
   },
   ios: {
     minVersion: '0.1.0',
