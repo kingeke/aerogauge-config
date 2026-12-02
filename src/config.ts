@@ -32,8 +32,8 @@ const site = 'https://kingeke.github.io/aerogauge-config/'
 
 const config: UpdateConfig = {
   android: {
-    minVersion: '0.1.0',
-    latestVersion: '0.1.0',
+    minVersion: '1.0.2',
+    latestVersion: '1.0.2',
     updateUrl: site,
   },
   ios: {
