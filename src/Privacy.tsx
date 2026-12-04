@@ -107,8 +107,8 @@ export default function Privacy() {
           The app uses Firebase Crashlytics and Google Analytics for Firebase, run by Google
           (<a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>), to find crashes
           and see which features are used. They receive crash details (stack trace, device model, OS and app
-          version), the screens you open and features you use (for example, that a journey was started, how long and how far it was
-          length in minutes and whether GPS was good), and a random app installation ID. They never receive your
+          version), the screens you open and features you use (for example, that a journey was started, how long and how far it was,
+          and whether GPS was good), and a random app installation ID. They never receive your
           location, places, routes or journeys, and the advertising ID is not collected. This data is not linked
           to your identity and is not used for advertising. You can turn both off in Settings → Privacy.
         </p>
