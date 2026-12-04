@@ -1,4 +1,4 @@
-const updated = '27 November 2026'
+const updated = '4 December 2026'
 const contact = 'https://github.com/kingeke/aerogauge-config/issues'
 
 export default function Privacy() {
@@ -95,6 +95,23 @@ export default function Privacy() {
           </a>
           ).
         </p>
+        <h3>Weather</h3>
+        <p>
+          To show the weather at your departure and arrival airports, the app sends the coordinates of the places
+          you picked for the journey, rounded to about 1 km, and the date to Open-Meteo
+          (<a href="https://open-meteo.com/en/terms">terms and privacy</a>), which also receives your IP address.
+          Your phone's own GPS position is never sent. Weather data by Open-Meteo.com (CC BY 4.0).
+        </p>
+        <h3>Crash reports and usage statistics</h3>
+        <p>
+          The app uses Firebase Crashlytics and Google Analytics for Firebase, run by Google
+          (<a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>), to find crashes
+          and see which features are used. They receive crash details (stack trace, device model, OS and app
+          version), the screens you open and features you use (for example, that a journey was started, how long and how far it was
+          length in minutes and whether GPS was good), and a random app installation ID. They never receive your
+          location, places, routes or journeys, and the advertising ID is not collected. This data is not linked
+          to your identity and is not used for advertising. You can turn both off in Settings → Privacy.
+        </p>
         <h3>Purchases</h3>
         <p>
           Buying the app is handled by Google Play or the App Store. We do not receive your payment details. Google
@@ -107,8 +124,8 @@ export default function Privacy() {
         <h2>What we don't do</h2>
         <ul>
           <li>We don't sell or share your data.</li>
-          <li>We don't use advertising, analytics or crash-reporting services.</li>
-          <li>We don't collect anything that identifies you.</li>
+          <li>We don't use advertising or advertising IDs, and we don't track you across other apps or websites.</li>
+          <li>We don't collect your name, email or anything else that identifies you.</li>
         </ul>
       </section>
 
@@ -117,9 +134,14 @@ export default function Privacy() {
         <ul>
           <li>Delete individual journeys in the app's history, or swipe them away.</li>
           <li>Turn off location or camera access at any time in your phone's settings.</li>
+          <li>Turn off crash reports and usage statistics in the app's Settings → Privacy.</li>
           <li>Uninstalling the app deletes all of its data from your phone.</li>
         </ul>
-        <p>Because we never receive your data, there is nothing for us to export or delete on our side.</p>
+        <p>
+          Your journeys and places never reach us, so there is nothing of them for us to export or delete. Crash
+          reports and usage statistics are kept by Firebase for a limited time and are not linked to you; turn
+          them off in Settings → Privacy to stop sending them.
+        </p>
       </section>
 
       <section className="card">
