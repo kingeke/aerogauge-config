@@ -1,5 +1,7 @@
 import type { ReactNode } from 'react'
 import config from './config'
+import { base, img } from './links'
+import { Footer, Nav } from './Site'
 
 /**
  * Store links. Android comes from the update rules (the Play listing).
@@ -9,9 +11,6 @@ import config from './config'
 const PLAY_URL = config.android.updateUrl
 const APP_STORE_URL: string | null = null
 
-const base = import.meta.env.BASE_URL
-const img = (name: string) => `${base}img/${name}`
-const support = 'https://github.com/kingeke/aerogauge-config/issues'
 
 function PlayBadge() {
   return (
@@ -130,20 +129,7 @@ const faqs: { q: string; a: ReactNode }[] = [
 export default function Landing() {
   return (
     <>
-      <nav className="nav">
-        <a className="brand" href={base}>
-          <img src={img('icon.png')} alt="" width={36} height={36} />
-          <span>AeroGauge</span>
-        </a>
-        <div className="nav-links">
-          <a href="#features">Features</a>
-          <a href="#privacy">Privacy</a>
-          <a href="#faq">FAQ</a>
-          <a className="nav-cta" href="#download">
-            Get the app
-          </a>
-        </div>
-      </nav>
+      <Nav home />
 
       <header className="hero">
         <div className="hero-glow" aria-hidden="true" />
@@ -323,16 +309,7 @@ export default function Landing() {
         <Stores />
       </section>
 
-      <footer className="foot">
-        <div>
-          <a href={`${base}privacy/`}>Privacy</a>
-          <a href={support}>Support</a>
-        </div>
-        <p>
-          AeroGauge shows GPS ground speed. It is not airspeed, not a certified aviation instrument and not for
-          navigation. Google Play is a trademark of Google LLC. App Store is a trademark of Apple Inc.
-        </p>
-      </footer>
+      <Footer />
     </>
   )
 }
