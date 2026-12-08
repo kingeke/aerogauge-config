@@ -13,7 +13,7 @@ export function Nav({ home }: { home?: boolean }) {
       </a>
       <div className="nav-links">
         <a href={to('features')}>Features</a>
-        <a href={home ? '#privacy' : `${base}privacy/`}>Privacy</a>
+        <a href={`${base}privacy/`}>Privacy</a>
         <a href={to('faq')}>FAQ</a>
         <a className="nav-cta" href={to('download')}>
           Get the app
