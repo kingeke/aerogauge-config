@@ -1,10 +1,14 @@
-# AeroGauge update config
+# AeroGauge website and update config
 
-Remote "force update" rules for the AeroGauge app, published with GitHub Pages
-at <https://kingeke.github.io/aerogauge-config/>. The app reads
-`config.json` from there.
+Published with GitHub Pages at <https://kingeke.github.io/aerogauge-config/>:
 
-**To change the rules, edit [`src/config.ts`](src/config.ts) and push to `main`.**
+- `/`: the AeroGauge product page (`src/Landing.tsx`, `src/landing.css`, images in `public/img/`).
+  Store links are at the top of `Landing.tsx`: set `APP_STORE_URL` once the iOS app is live.
+- `/privacy/`: privacy policy (`src/Privacy.tsx`).
+- `/status/`: the current update rules, for the developer (not linked from the site).
+- `/config.json`: the remote "force update" rules the app reads.
+
+**To change the update rules, edit [`src/config.ts`](src/config.ts) and push to `main`.**
 GitHub Actions builds the site and republishes `config.json` (about a minute).
 
 ```bash

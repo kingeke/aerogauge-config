@@ -16,7 +16,7 @@ export default function Privacy() {
         <h2>In short</h2>
         <ul>
           <li>Your location, journeys and places stay on your phone. We never receive them.</li>
-          <li>No account, no ads, no analytics, no tracking.</li>
+          <li>No account and no ads. Optional crash reports and usage statistics never include where you are or where you go, and you can turn them off.</li>
           <li>The camera view is only shown on screen. Nothing is recorded or uploaded.</li>
           <li>Maps are loaded from a map provider, which sees which map area your phone asks for.</li>
           <li>"Search online" sends only the words you type to a search service.</li>

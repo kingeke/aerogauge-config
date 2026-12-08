@@ -28,12 +28,12 @@ function Platform({ name, rules }: { name: string; rules: PlatformRules }) {
   )
 }
 
-export default function App() {
+export default function Status() {
   const { messages } = config
   return (
     <main>
       <header>
-        <div className="logo">✈</div>
+        <a className="logo" href="../">✈</a>
         <div>
           <h1>AeroGauge</h1>
           <p className="sub">Update configuration</p>
@@ -73,7 +73,7 @@ export default function App() {
           </li>
           <li>Commit to <code>main</code>. The site redeploys in about a minute.</li>
           <li>
-            The app reads <a href="config.json">config.json</a> at launch.
+            The app reads <a href="../config.json">config.json</a> at launch.
           </li>
         </ol>
         <details>
@@ -83,7 +83,7 @@ export default function App() {
       </section>
 
       <footer>
-        <a href="privacy/">Privacy policy</a>
+        <a href="../">Home</a> · <a href="../privacy/">Privacy policy</a>
       </footer>
     </main>
   )
