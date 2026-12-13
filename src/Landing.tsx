@@ -110,7 +110,7 @@ const faqs: { q: string; a: ReactNode }[] = [
   },
   {
     q: 'Why does the speed sometimes show “– – –”?',
-    a: 'AeroGauge never guesses. When the GPS signal is lost, stale or too inaccurate, it hides the number instead of showing a wrong one. Sitting near a window helps; the GPS signal screen tells you how good the fix is and how it has changed during your trip.',
+    a: 'AeroGauge never guesses. When the GPS signal is lost, stale or too inaccurate, it hides the number instead of showing a wrong one. The GPS signal screen tells you how good the fix is and how it has changed during your trip.',
   },
   {
     q: 'Is it only for flights?',
@@ -141,7 +141,7 @@ export default function Landing() {
             How fast are you <em>really</em> going?
           </h1>
           <p className="lede">
-            AeroGauge turns your phone into a precise speedometer and journey tracker for the window seat. See
+            AeroGauge turns your phone into a precise speedometer and journey tracker. See
             your ground speed, altitude, progress and arrival time on any flight, train or road trip, even in
             flight mode.
           </p>
@@ -304,7 +304,7 @@ export default function Landing() {
 
       <section className="final" id="download">
         <img src={img('icon.png')} alt="" width={88} height={88} />
-        <h2>Ready for your next window seat?</h2>
+        <h2>Ready for your next journey?</h2>
         <p>Install before you board: everything you need works offline.</p>
         <Stores />
       </section>
