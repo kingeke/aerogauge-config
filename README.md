@@ -7,6 +7,10 @@ Published with GitHub Pages at <https://kingeke.github.io/aerogauge-config/>:
 - `/privacy/`: privacy policy (`src/Privacy.tsx`).
 - `/status/`: the current update rules, for the developer (not linked from the site).
 - `/config.json`: the remote "force update" rules the app reads.
+- `/i18n/<code>.json`: the app's texts in every language except English
+  (`public/i18n/`). Edit and push to `main` to change wording without an app
+  release. Keep the keys and `{0}` placeholders as they are; English and the
+  full rules are in the app repo (CLAUDE.md, "Languages").
 
 **To change the update rules, edit [`src/config.ts`](src/config.ts) and push to `main`.**
 GitHub Actions builds the site and republishes `config.json` (about a minute).
